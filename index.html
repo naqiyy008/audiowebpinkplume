@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pink Plume - Galeri Lagu</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="main-nav">
+        <div class="navbar-brand">
+            <img src="portal_logo.jpg" alt="Logo Navbar" class="navbar-logo">
+            <span class="logo-text">PINK PLUME</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#jowoan" class="scroll-link">Jowoan</a></li>
+            <li><a href="#indoan" class="scroll-link">Indoan</a></li>
+        </ul>
+    </nav>
+    <header class="hero">
+        <h1>Selamat Datang di Galeri Lagu Pilihan</h1>
+        <p>Pilih Tembang Jowo atau Indoan favoritmu.</p>
+    </header>
+
+    <div class="container">
+
+        <section id="jowoan" class="song-section">
+            <h2>🎵 Jowoan - SABAR (SINAU BARENG) 🎵</h2>
+            <div class="song-card">
+                <section class="audio-section">
+                    <h3>KARAOKE VER</h3>
+                    <audio controls class="audio-player">
+                        <source src="Sabar - Sadewok _ Piano Karaoke by Andre Panggabean.mp3" type="audio/mp3">
+                        Maaf, browser Anda tidak mendukung elemen audio.
+                    </audio>
+                    <p class="audio-note">BY SADEWOK</p>
+                </section>
+                
+                <section class="lyrics-section">
+                    <h3>Lirik Lagu</h3>
+                    <div class="lyrics-content">
+                        <p>Sabendino rasane rakaruan<br>
+                        ngombe kopi legi neng rasane pait tenan</p>
+
+                        <p>Mangan mangut lele rasane kok podo tempe<br>
+                        opo koyo ngene rasane wong ora ndue</p>
+
+                        <p class="chorus"><strong>Cintaku mbokyo sampun le nesu-nesu</strong><br>
+                        <strong>kabeh iso rasah kudu nganggo mecucu</strong><br>
+                        <strong>emanen paras ayumu ndak bedo karo atimu</strong><br>
+                        <strong>rungokno tembangan manisku</strong></p>
+
+                        <p>Duh sayang ngapuntene saestu<br>
+                        yen dereng saget nuruti opo karepmu</p>
+
+                        <p>tapi ojo sumelang ono dino liyane bakal<br>
+                        tak upayake mbuh kepie corone</p>
+
+                        <p class="chorus"><strong>Tresnoku ora bakal luntur sayangku rabakal goyah senajan kahanane bubrah</strong><br>
+                        <strong>aku bakal setia ora mungkin mendua matursuwun sampun ono ngancani neng sabendino</strong></p>
+                    </div>
+                </section>
+            </div>
+        </section>
+        
+        <hr class="separator">
+
+        <section id="indoan" class="song-section alt-bg">
+            <h2>🎤 Indoan - Bawa Dia Kembali 🎤</h2>
+            <div class="song-card">
+                <section class="audio-section">
+                    <h3>KARAOKE VER</h3>
+                    <audio controls class="audio-player">
+                        <source src="Bawa Dia Kembali - Mahalini  Piano Karaoke by Andre Panggabean.mp3" type="audio/mp3">
+                        Maaf, browser Anda tidak mendukung elemen audio.
+                    </audio>
+                    <p class="audio-note">BY MAHALINI</p>
+                </section>
+
+                <section class="lyrics-section">
+                    <h3>Lirik Lagu</h3>
+                    <div class="lyrics-content">
+                        <p>Malam ini aku menanti<br>
+                        Kedatanganmu mengisi sepiku<br>
+                        Lama terasa waktu bergulir<br>
+                        Karena dirimu tak bersamaku</p>
+
+                        <p class="chorus"><strong>Oh Tuhan tolonglah bawa dia kembali</strong><br>
+                        <strong>Bersamaku di sini menjagaku selalu</strong><br>
+                        <strong>Dengarlah doaku yang tak pernah meminta</strong><br>
+                        <strong>Bawa dia kembali bersama walau hanya sesaat</strong></p>
+
+                        <p>Masih terasa hembus napasmu<br>
+                        Saat ku gundah kau lipur laraku<br>
+                        Kini terasa semakin dalam<br>
+                        Rasa rinduku pada dirimu</p>
+
+                        <p class="chorus"><strong>Oh Tuhan tolonglah bawa dia kembali</strong><br>
+                        <strong>Bersamaku di sini menjagaku selalu</strong><br>
+                        <strong>Dengarlah doaku yang tak pernah meminta</strong><br>
+                        <strong>Bawa dia kembali bersama walau hanya sesaat</strong></p>
+
+                        <p class="chorus"><strong>Oh Tuhan tolonglah bawa dia kembali (bawa dia kembali)</strong><br>
+                        <strong>Bersamaku di sini menjagaku selalu</strong><br>
+                        <strong>Dengarlah doaku yang tak pernah meminta</strong><br>
+                        <strong>Bawa dia kembali bersama walau hanya sesaat</strong></p>
+
+                        <p>Walau hanya sesaat<br>
+                        Walau hanya sesaat</p>
+                    </div>
+                </section>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Pink Plume [KELOMPOK 6]. Hak Cipta Dilindungi.</p>
+        <p>Dibuat untuk Tugas [RPL].</p>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+
+</body>
+
+</html>

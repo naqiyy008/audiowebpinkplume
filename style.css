@@ -1,0 +1,257 @@
+/* Warna Pink Anda */
+:root {
+    --pink-lightest: #ffe5ec; 
+    --pink-light: #ffc2d1;    
+    --pink-medium: #ffb3c6;   
+    --pink-dark: #ff8fab;     
+    --pink-darkest: #fb6f92;  
+    --text-dark: #333;        
+    --text-light: #fff;       
+}
+
+/* Pengaturan Dasar dan Smooth Scroll */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth; 
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--pink-lightest);
+    color: var(--text-dark);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* NAV BAR STYLING */
+.main-nav {
+    background-color: var(--pink-darkest);
+    padding: 10px 40px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    position: sticky; 
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+}
+
+.navbar-logo {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    margin-right: 15px;
+    border: 2px solid var(--text-light);
+}
+
+.logo-text {
+    color: var(--text-light);
+    font-size: 1.5em;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: var(--text-light);
+    text-decoration: none;
+    font-weight: 500;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.nav-links a:hover {
+    background-color: var(--pink-dark); 
+}
+
+
+/* Hero Section */
+.hero {
+    background-color: var(--pink-dark); 
+    color: var(--text-light);
+    /* UBAH DARI 40px MENJADI 60px UNTUK JARAK ATAS/BAWAH YANG LEBIH BESAR */
+    padding: 60px 0; 
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.hero h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+.hero p {
+    font-size: 1.1em;
+}
+
+/* Container Utama */
+.container {
+    flex-grow: 1;
+    /* UBAH DARI 40px MENJADI 60px UNTUK MEMBERI RUANG LEGA DI BAWAH HERO */
+    padding: 60px 20px; 
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Song Section Styling */
+.song-section {
+    width: 100%;
+    padding: 40px;
+    /* UBAH margin-bottom INI (Misalnya dari 30px menjadi 50px) */
+    margin-bottom: 50px; 
+    border-radius: 15px;
+    background-color: var(--pink-light); 
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border: 2px solid var(--pink-medium); 
+    padding-top: 70px; 
+    margin-top: -50px; 
+}
+
+/* Alternating Background untuk Indoan */
+.alt-bg {
+    background-color: var(--pink-medium); 
+}
+
+.song-section h2 {
+    color: var(--pink-darkest); 
+    margin-bottom: 25px;
+    border-bottom: 3px solid var(--pink-dark);
+    padding-bottom: 10px;
+    text-align: center;
+}
+.song-section h3 {
+    color: var(--pink-darkest);
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.artist-note {
+    text-align: center;
+    font-style: italic;
+    color: var(--pink-dark);
+    margin-bottom: 20px;
+}
+
+.song-card {
+    display: grid;
+    grid-template-columns: 1fr; /* Mengubah ini karena audio dan lirik lebih baik dipisah */
+    gap: 30px;
+}
+
+.audio-section {
+    padding: 0; /* Override padding section utama */
+    background: none;
+    box-shadow: none;
+    border: none;
+}
+.lyrics-section {
+    padding: 0; /* Override padding section utama */
+    background: none;
+    box-shadow: none;
+    border: none;
+}
+
+
+/* Audio Player Styling */
+.audio-player {
+    width: 100%;
+    background-color: var(--pink-medium); 
+    border-radius: 8px;
+    outline: none;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 5px 0;
+}
+
+.audio-note {
+    font-size: 0.9em;
+    margin-top: 10px;
+    color: var(--pink-darkest);
+}
+
+/* Lirik Styling */
+.lyrics-content {
+    font-size: 1.1em;
+    padding: 15px;
+    border-radius: 8px;
+    background-color: var(--pink-lightest);
+}
+
+.lyrics-content p {
+    margin-bottom: 15px;
+}
+
+.lyrics-content .chorus {
+    font-weight: 700;
+    color: var(--pink-darkest); 
+    background-color: var(--pink-medium);
+    padding: 12px;
+    border-radius: 8px;
+    margin: 20px 0;
+    border-left: 5px solid var(--pink-darkest);
+}
+
+.separator {
+    border: 0; 
+    height: 1px; 
+    background-color: var(--pink-dark); 
+    margin: 40px 0;
+}
+
+/* FOOTER STYLING */
+footer {
+    text-align: center;
+    padding: 15px 0;
+    background-color: var(--pink-darkest); 
+    color: var(--text-light);
+    margin-top: auto;
+    font-size: 0.9em;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* Media Query untuk Tampilan Ponsel */
+@media (max-width: 768px) {
+    .main-nav {
+        flex-direction: column;
+        padding: 10px 15px;
+    }
+    
+    .nav-links {
+        margin-top: 10px;
+        justify-content: center;
+        width: 100%;
+        gap: 10px;
+    }
+    
+    .logo-text {
+        font-size: 1.3em;
+    }
+
+    .hero h1 {
+        font-size: 2em;
+    }
+
+    .container {
+        padding: 20px 10px;
+    }
+    
+    .song-section {
+        padding: 20px;
+    }
+}
